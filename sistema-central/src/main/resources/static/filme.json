@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "nome": "Piratas do Caribe",
+    "genero": "Aventura",
+    "foto": "http://10.0.2.2:8080/imagens/piratas.png"
+  },
+  {
+    "id": "10",
+    "nome": "La La Land",
+    "genero": "Musical",
+    "foto": "http://10.0.2.2:8080/imagens/lalaland.png"
+  },
+  {
+    "id": "20",
+    "nome": "Oppenheimer",
+    "genero": "Drama",
+    "foto": "http://10.0.2.2:8080/imagens/oppenheimer.png"
+  },
+  {
+    "id": "30",
+    "nome": "Interestelar",
+    "genero": "Ficção Científica",
+    "foto": "http://10.0.2.2:8080/imagens/interestelar.png"
+  },
+  {
+    "id": "40",
+    "nome": "Parasita",
+    "genero": "Suspense",
+    "foto": "http://10.0.2.2:8080/imagens/parasita.png"
+  }
+]
